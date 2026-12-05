@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://tytymoore08-dev.github.io/sitemap.xml
